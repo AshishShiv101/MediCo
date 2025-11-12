@@ -1,0 +1,86 @@
+# -----------------------------
+# Python / Backend ignores
+# -----------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.sqlite3
+*.db
+*.pid
+*.seed
+*.bak
+
+# Virtual environment
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+
+# Environment files
+.env
+*.env
+
+# PyInstaller
+*.spec
+build/
+dist/
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.code-workspace
+
+# Cache & temporary files
+.cache/
+*.log
+*.tmp
+*.swp
+*.swo
+*.bak
+
+# Python project configs
+.pytest_cache/
+.mypy_cache/
+coverage/
+htmlcov/
+*.cover
+*.coverage
+
+# -----------------------------
+# Node.js / Frontend ignores
+# -----------------------------
+client/node_modules/
+client/.next/
+client/.nuxt/
+client/.cache/
+client/dist/
+client/build/
+client/.env.local
+client/.env.development
+client/.env.production
+
+# -----------------------------
+# Logs and temp files
+# -----------------------------
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# -----------------------------
+# System / OS files
+# -----------------------------
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# -----------------------------
+# Other
+# -----------------------------
+*.lock
+.lock/
