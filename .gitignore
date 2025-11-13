@@ -19,9 +19,8 @@ venv/
 ENV/
 env.bak/
 
-# Environment files
-.env
-*.env
+# Environment file (inside server)
+server/.env
 
 # PyInstaller
 *.spec
